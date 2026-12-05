@@ -1,0 +1,10 @@
+.venv*/
+__pycache__/
+*.pyc
+build/
+dist/
+Output/
+models/
+config.json
+translation_cache.json
+*.spec
